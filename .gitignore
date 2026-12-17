@@ -1,2 +1,4 @@
 volumes
 suitercrm/mariadb-backups
+jellyfin
+*.env
